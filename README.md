@@ -206,6 +206,38 @@ Painel web que consome a API de Estoque: tela para acompanhar e gerenciar os pro
 
 <div align="center">
 
+<a href="https://github.com/thiagomartinsmdev/meus-gastos">
+<img src="https://img.shields.io/badge/MEUS_GASTOS-050816?style=for-the-badge&logo=pwa&logoColor=00D9FF" alt="Meus Gastos" />
+</a>
+<img src="https://img.shields.io/badge/PWA-050816?style=for-the-badge&logo=javascript&logoColor=00D9FF" alt="PWA" />
+<img src="https://img.shields.io/github/last-commit/thiagomartinsmdev/meus-gastos?style=for-the-badge&labelColor=050816&color=00D9FF" alt="Last commit" />
+
+</div>
+
+### Meus Gastos
+
+App de controle de gastos pessoais que funciona offline e pode ser instalado no celular. Eu mesmo uso no dia a dia.
+
+- Orçamento mensal com barra de progresso e valor disponível.
+- Cadastro, edição e exclusão de gastos, com categoria, forma de pagamento e data.
+- Gastos fixos gerados automaticamente a cada mês.
+- Relatório por categoria, com comparação com o mês anterior.
+- Exportação em CSV e backup em JSON, com dados guardados só no aparelho.
+- Testes automatizados com Node, sem dependências externas.
+
+**Technologies:** HTML, CSS and JavaScript (PWA).
+
+<div align="center">
+
+<a href="https://thiagomartinsmdev.github.io/meus-gastos/"><img src="https://img.shields.io/badge/LIVE_DEMO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=050816" alt="Live demo" /></a>
+<a href="https://github.com/thiagomartinsmdev/meus-gastos"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-00D9FF?style=for-the-badge&logo=github&logoColor=050816" alt="View source code" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
 <a href="https://github.com/thiagomartinsmdev/thiagomartinsmdev.github.io">
 <img src="https://img.shields.io/badge/PERSONAL_PORTFOLIO-050816?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Personal Portfolio" />
 </a>
