@@ -197,8 +197,9 @@ Painel web que consome a API de Estoque: tela para acompanhar e gerenciar os pro
 
 <div align="center">
 
-<a href="https://thiagomartinsmdev.github.io/painel-estoque/"><img src="https://img.shields.io/badge/LIVE_DEMO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=050816" alt="Live demo" /></a>
-<a href="https://github.com/thiagomartinsmdev/painel-estoque"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-00D9FF?style=for-the-badge&logo=github&logoColor=050816" alt="View source code" /></a>
+<a href="https://thiagomartinsmdev.github.io/painel-estoque/"><b>🌐 LIVE DEMO</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/thiagomartinsmdev/painel-estoque"><b>💻 SOURCE CODE</b></a>
 
 </div>
 
@@ -229,8 +230,9 @@ App de controle de gastos pessoais que funciona offline e pode ser instalado no 
 
 <div align="center">
 
-<a href="https://thiagomartinsmdev.github.io/meus-gastos/"><img src="https://img.shields.io/badge/LIVE_DEMO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=050816" alt="Live demo" /></a>
-<a href="https://github.com/thiagomartinsmdev/meus-gastos"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-00D9FF?style=for-the-badge&logo=github&logoColor=050816" alt="View source code" /></a>
+<a href="https://thiagomartinsmdev.github.io/meus-gastos/"><b>🌐 LIVE DEMO</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/thiagomartinsmdev/meus-gastos"><b>💻 SOURCE CODE</b></a>
 
 </div>
 
